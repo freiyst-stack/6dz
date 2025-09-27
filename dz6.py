@@ -1,0 +1,3 @@
+import colorama
+print(dir(colorama)) # список атрибутів та методів
+help(colorama) # отримати довідку про модуль
